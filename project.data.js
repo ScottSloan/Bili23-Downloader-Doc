@@ -1,22 +1,22 @@
 export default {
   load() {
     return {
-      version: '2.22.0',
-      date: '2026-12-04',
+      version: '2.22.1',
+      date: '2026-12-05',
       lanzou: {
-        windows_exe_key: 'i0aTF4ih84bi',
-        windows_zip_key: 'iG6DX4ih89pc',
-        windows_7_exe_key: 'isSvl4ih86uj',
-        linux_amd64_deb_key: 'iVsh64ih75na',
-        linux_amd64_tar_gz_key: 'iVxBl4ih7dch',
-        linux_arm64_deb_key: 'iKnC14ih7hsh',
-        linux_arm64_tar_gz_key: 'iAbtP4ih7nsd',
-        linux_amd64_rpm_key: 'iNQoe4ih7vha',
-        linux_amd64_appimage_key: 'iWZPt4ih7soj',
-        linux_arm64_rpm_key: 'iVI8D4ih71jc',
-        linux_arm64_appimage_key: 'iJNHb4ih6x8h',
-        macos_aarch64_key: 'iPnJu4ih7ypg',
-        macos_x86_64_key: 'ijRDD4ih81yd'
+        windows_exe_key: 'iGYCp4ij4jgb',
+        windows_zip_key: 'i9EkP4ij4ncb',
+        windows_7_exe_key: 'i1DWC4ij4l9g',
+        linux_amd64_deb_key: 'iA5uZ4ij41re',
+        linux_amd64_tar_gz_key: 'ixyKM4ij43aj',
+        linux_arm64_deb_key: 'iL7nO4ij44ni',
+        linux_arm64_tar_gz_key: 'icpZQ4ij481a',
+        linux_amd64_rpm_key: 'iSc9a4ij4dze',
+        linux_amd64_appimage_key: 'i5OCN4ij4c3g',
+        linux_arm64_rpm_key: 'i8qSk4ij40fg',
+        linux_arm64_appimage_key: 'iS9lp4ij3xsb',
+        macos_aarch64_key: 'iMhYR4ij4fef',
+        macos_x86_64_key: 'iaeCj4ij4hwf'
       }
     }
   }
